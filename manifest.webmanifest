@@ -1,0 +1,20 @@
+{
+  "name": "Blood Donation Log",
+  "short_name": "Donation Log",
+  "description": "献血履歴・献血ルーム・都道府県を記録するコレクションアプリ",
+  "lang": "ja",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f6f2",
+  "theme_color": "#f8f6f2",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
